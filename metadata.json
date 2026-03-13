@@ -1,0 +1,7 @@
+{
+  "name": "StampSnap - Pro Photo Stamper",
+  "description": "A versatile photo stamping app with GPS location, mini-maps, customizable timestamps, and batch processing.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
