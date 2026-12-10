@@ -1,20 +1,36 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+
+# ðŸ“ StampSnap Pro â€” GPS Photo Stamper & EXIF Geotagging Studio
+
+**Precision browser-based GPS photo stamping web app built with React, TypeScript & Konva Canvas.**  
+Overlay accurate GPS coordinates, interactive mini-maps, customizable timestamps, EXIF metadata, and brand logos directly onto photos â€” 100% client-side.
+
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![React](https://img.shields.io/badge/React-18+-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![Konva](https://img.shields.io/badge/Canvas-Konva.js-0D83CD?style=for-the-badge)](https://konvajs.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
+
 </div>
 
-# Run and deploy your AI Studio app
+---
 
-This contains everything you need to run your app locally.
+## âœ¨ Key Features
 
-View your app in AI Studio: https://ai.studio/apps/80beaef4-e3c5-45ac-8607-963dbb6ec9ae
+- **High-Accuracy GPS Overlay:** Stamp latitude, longitude, altitude, and reverse-geocoded street addresses directly onto photos.
+- **Interactive Mini-Map Rendering:** Embed clean vector/map previews onto image corners with customizable layout styles.
+- **EXIF Metadata Extraction & Preservation:** Automatically reads camera & location metadata from uploaded photos.
+- **Custom Watermarks & Logos:** Drag, resize, and brand photos with custom PNG logos, typography, and timestamps via **Konva Canvas**.
+- **Privacy-First Client-Side Processing:** Images are processed locally in your browser without server uploads.
 
-## Run Locally
+## ðŸ› ï¸ Tech Stack
 
-**Prerequisites:**  Node.js
+- **Frontend:** React, TypeScript, Vite
+- **Graphics & Canvas Engine:** Konva / `react-konva`, HTML5 Canvas API
+- **AI / Geocoding Integration:** Google Gemini API (`@google/genai`)
 
+## ðŸš€ Run Locally
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Prerequisites
+- Node.js `v18+` and `npm`
+
+### Installation
